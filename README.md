@@ -1,5 +1,11 @@
 # VPS Auto Update Telegram
 
+[View project on my website →](https://jacoballen.ca/en/projects/vps-auto-update-telegram/)
+
+<a href="https://jacoballen.ca/en/projects/vps-auto-update-telegram/"><img src="https://jacoballen.ca/assets/projects/vps-auto-update-telegram/workflow-en.svg" alt="Workflow: monitoring, Telegram approval, backup and service verification." width="900"></a>
+
+*Workflow diagram.*
+
 Un agent local pour Ubuntu/Debian qui vérifie les mises à jour Ubuntu et les images Docker des services actifs d’un projet Docker Compose. Pour les mises à jour détectées automatiquement, il attend 24 heures par défaut, puis envoie une demande Telegram avec les boutons **Installer et redémarrer si nécessaire** et **Ignorer**. La commande manuelle `/update` lance l'installation sans ce délai.
 
 Après approbation, il fait une sauvegarde protégée du système et, si des images Docker ont changé, une sauvegarde des données/configurations NetBird avant de mettre à jour. Il simule `apt-get full-upgrade` pour afficher le plan, y compris les suppressions éventuelles, puis l’exécute seulement après approbation. Il met aussi à jour les services Docker actifs du Compose indiqué, vérifie l’API NetBird et l’état des conteneurs, puis redémarre uniquement si Ubuntu crée `/var/run/reboot-required`. Au retour du VPS, Telegram reçoit un message de confirmation.
