@@ -1,5 +1,13 @@
 # VPS Auto Update Telegram
 
+## Télécharger la version prête à utiliser
+
+**[Télécharger VPS Auto Update Telegram (.zip)](https://github.com/Allen-Jacob/vps-auto-update-telegram/releases/latest/download/VPS-Auto-Update-Telegram-Linux.zip)** · [Notes de version](https://github.com/Allen-Jacob/vps-auto-update-telegram/releases/tag/v0.1.0)
+
+Décompresse le ZIP sur ton VPS Ubuntu/Debian. Avec systemd, Python 3, Docker Compose v2 et un projet Compose NetBird existant, lance `sudo bash ./install.sh` dans le dossier. L’installateur configure les services et demande les réglages Telegram. Lis le README avant de l’exécuter; cette archive n’installe rien automatiquement au téléchargement.
+
+Le fichier `SHA256SUMS.txt` de la release permet de vérifier le téléchargement avec `shasum -a 256 -c SHA256SUMS.txt`. Les archives « Source code » de GitHub restent disponibles pour le développement.
+
 [View project on my website →](https://jacoballen.ca/en/projects/vps-auto-update-telegram/)
 
 <a href="https://jacoballen.ca/en/projects/vps-auto-update-telegram/"><img src="https://jacoballen.ca/assets/projects/vps-auto-update-telegram/workflow-en.svg" alt="Workflow: monitoring, Telegram approval, backup and service verification." width="900"></a>
